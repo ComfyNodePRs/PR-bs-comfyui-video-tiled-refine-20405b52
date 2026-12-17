@@ -1,0 +1,30 @@
+[project]
+name = "bs-comfyui-video-tiled-refine"
+version = "0.25.0"
+description = "Spatial + temporal tiled hires-fix (generative second pass) for MiniMax H3 and LTX-Video in ComfyUI. Refines a 768p clip to ~2K on a 24 GB GPU by re-sampling overlapping video tiles at low denoise and blending them, with long-clip sectioned refine, SeedVR2 clean-up and video continue / bridge nodes. A Bone-Studio tool."
+authors = [
+    { name = "Enob-Studio S.L." },
+    { name = "Juan Gea", email = "juangea@bone-studio.com" },
+]
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+readme = "README.md"
+# torch and every comfy.* module are provided by ComfyUI itself. No extra pip dependencies.
+dependencies = []
+classifiers = [
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Repository = "https://github.com/juangea/bs-comfyui-video-tiled-refine"
+Issues = "https://github.com/juangea/bs-comfyui-video-tiled-refine/issues"
+
+# Metadata for the ComfyUI Registry (comfy-cli). Does not affect runtime.
+[tool.comfy]
+PublisherId = "bonestudio"
+DisplayName = "BS Video Tiled Refine"
+Icon = "https://raw.githubusercontent.com/juangea/bs-comfyui-video-tiled-refine/main/docs/icon.png"
+# MiniMax H3 core support (comfy_extras/nodes_minimax_h3.py) shipped in ComfyUI v0.30.0 (2026-08-03).
+requires-comfyui = ">=0.30.0"

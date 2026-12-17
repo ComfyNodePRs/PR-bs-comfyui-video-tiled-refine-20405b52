@@ -1,0 +1,12 @@
+# Not part of the package published to the Comfy Registry (.gitignore syntax).
+tests/
+.github/
+/docs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.gitattributes
+*.part
+*.tmp
+*.zip
+*.log
